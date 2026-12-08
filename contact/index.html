@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inquire — Hou Yunfeng</title>
+<meta name="description" content="Enquire about a painting, or begin a commission. Reply within two working days. English and 中文. Studio in Chengdu, shipping worldwide.">
+<link rel="canonical" href="https://houyunfeng.art/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hou Yunfeng">
+<meta property="og:title" content="Inquire — Hou Yunfeng">
+<meta property="og:description" content="Enquire about a painting, or begin a commission. Reply within two working days. English and 中文. Studio in Chengdu, shipping worldwide.">
+<meta property="og:url" content="https://houyunfeng.art/contact/">
+<meta property="og:image" content="https://houyunfeng.art/assets/img/og/contact.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inquire — Hou Yunfeng">
+<meta name="twitter:description" content="Enquire about a painting, or begin a commission. Reply within two working days. English and 中文. Studio in Chengdu, shipping worldwide.">
+<meta name="twitter:image" content="https://houyunfeng.art/assets/img/og/contact.jpg">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="">
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="wordmark" href="/">Hou&nbsp;Yunfeng <span>— Studio</span></a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav__links" id="navLinks" aria-label="Primary"><a href="/works/">Works</a><a href="/about/">About</a><a href="/commissions/">Commissions</a><a href="/contact/" aria-current="page">Inquire</a></nav>
+  </div>
+</header>
+<main>
+<section class="sec sec--tight" style="padding-top:clamp(44px,6vw,84px)">
+  <div class="wrap">
+    <div class="split" style="align-items:start">
+      <div>
+        <p class="eyebrow">Inquire</p>
+        <h1 class="display" style="margin:16px 0 22px;max-width:18ch">Tell us about<br>the wall.</h1>
+        <p class="lede" style="margin-bottom:30px">Whether it is one of the seven works or a
+        commission, a reply comes within two working days, usually with more photographs.</p>
+        <table class="specs" style="max-width:420px"><tbody>
+          <tr><th>Email</th><td><a href="mailto:studio@houyunfeng.art" style="border-bottom:1px solid var(--rule)">studio@houyunfeng.art</a></td></tr>
+          <tr><th>Studio</th><td>Chengdu, China</td></tr>
+          <tr><th>Reply time</th><td>Within 2 working days</td></tr>
+          <tr><th>Languages</th><td>English · 中文</td></tr>
+        </tbody></table>
+        <p class="small" style="margin-top:30px;max-width:38ch">Prefer to talk it through? Say so in the
+        message and a fifteen-minute call is proposed, with two or three works put in daylight
+        for you to see.</p>
+      </div>
+      <div>
+        <form class="form" id="inquiryForm" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="country">Country</label>
+              <input id="country" name="country" type="text" autocomplete="country-name">
+            </div>
+            <div class="field">
+              <label for="subject">Interested in</label>
+              <select id="subject" name="subject"><option value="Whispers of Light (50 × 50 cm)">Whispers of Light (50 × 50 cm)</option><option value="Whispers of Light No. 2 (50 × 50 cm)">Whispers of Light No. 2 (50 × 50 cm)</option><option value="Whispers of Light No. 3 (50 × 50 cm)">Whispers of Light No. 3 (50 × 50 cm)</option><option value="Gathering Azure (30 × 120 cm)">Gathering Azure (30 × 120 cm)</option><option value="Rose Drift (90 × 50 cm)">Rose Drift (90 × 50 cm)</option><option value="Soft Rose Light (160 × 80 cm)">Soft Rose Light (160 × 80 cm)</option><option value="Drifting Gleam (100 × 100 cm)">Drifting Gleam (100 × 100 cm)</option><option value="A commission">A commission</option><option value="Something else">Something else</option></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required
+              placeholder="The wall, the light, the room — or just a question about a work."></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+            <button class="btn btn--solid" type="submit" id="submitBtn">Send enquiry <span class="btn__arrow">→</span></button>
+            <span class="form__status" id="formStatus" role="status" aria-live="polite"></span>
+          </div>
+          <p class="form__note">Your details are used only to answer this enquiry. No list, no forwarding, no marketing.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <p class="eyebrow">Hou Yunfeng Studio</p>
+        <p class="lede" style="margin-top:16px;max-width:30ch">Original paintings of leaf-shadow light.
+        Painted by hand in Chengdu, China; shipped worldwide.</p>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="/works/">Works</a></li>
+          <li><a href="/about/">About the artist</a></li>
+          <li><a href="/commissions/">Commissions</a></li>
+          <li><a href="/contact/">Inquire</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Information</h4>
+        <ul>
+          <li><a href="/commissions/#faq">Shipping &amp; FAQ</a></li>
+          <li><a href="/commissions/#care">Care of the work</a></li>
+          <li><a href="mailto:studio@houyunfeng.art">studio@houyunfeng.art</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Hou Yunfeng. All works and images are the property of the artist.</span>
+      <span>Made in Chengdu, China</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

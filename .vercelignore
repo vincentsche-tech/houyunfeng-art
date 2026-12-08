@@ -1,0 +1,4 @@
+_build/
+*.py
+tmp_check.jpg
+README.md

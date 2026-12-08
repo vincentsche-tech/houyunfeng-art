@@ -1,0 +1,647 @@
+{
+ "001": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "001-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "001-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "001-face-480.webp"
+    }
+   ],
+   "color": "#a9b2c2",
+   "source": "06.jpg"
+  },
+  "wall": {
+   "width": 4000,
+   "height": 5315,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 1993,
+     "file": "001-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 1196,
+     "file": "001-wall-900.webp"
+    }
+   ],
+   "color": "#b6b8be",
+   "source": "07.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "001-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "001-detail-800.webp"
+    }
+   ],
+   "color": "#5c6770",
+   "source": "IMG_20261106_112055.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "001-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "001-back-600.webp"
+    }
+   ],
+   "color": "#8a8a8a",
+   "source": "IMG_20261204_151136.jpg"
+  }
+ },
+ "002": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "002-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "002-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "002-face-480.webp"
+    }
+   ],
+   "color": "#bcbec4",
+   "source": "02c75e80-cb92-454b-8342-08cff16208e0 拷贝.jpg"
+  },
+  "wall": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 1992,
+     "file": "002-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 1195,
+     "file": "002-wall-900.webp"
+    }
+   ],
+   "color": "#828082",
+   "source": "IMG_20261106_100044.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "002-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "002-detail-800.webp"
+    }
+   ],
+   "color": "#8a878d",
+   "source": "IMG_20261106_102202.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "002-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "002-back-600.webp"
+    }
+   ],
+   "color": "#888685",
+   "source": "IMG_20261204_151233.jpg"
+  }
+ },
+ "003": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "003-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "003-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "003-face-480.webp"
+    }
+   ],
+   "color": "#bbc0c0",
+   "source": "5b9d4427-2aa8-4465-ac67-67747186a90c 拷贝.jpg"
+  },
+  "wall": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 1992,
+     "file": "003-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 1195,
+     "file": "003-wall-900.webp"
+    }
+   ],
+   "color": "#7c7f7e",
+   "source": "IMG_20261106_100254.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "003-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "003-detail-800.webp"
+    }
+   ],
+   "color": "#6f7872",
+   "source": "IMG_20261106_112151.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "003-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "003-back-600.webp"
+    }
+   ],
+   "color": "#82817f",
+   "source": "IMG_20261204_151309.jpg"
+  }
+ },
+ "004": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "004-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "004-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "004-face-480.webp"
+    }
+   ],
+   "color": "#b6bfc8",
+   "source": "01.jpg"
+  },
+  "wall": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 2000,
+     "file": "004-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "004-wall-900.webp"
+    }
+   ],
+   "color": "#7d7f82",
+   "source": "03.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "004-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "004-detail-800.webp"
+    }
+   ],
+   "color": "#888a98",
+   "source": "IMG_20261106_102411.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "004-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "004-back-600.webp"
+    }
+   ],
+   "color": "#86837e",
+   "source": "IMG_20261204_151611.jpg"
+  }
+ },
+ "005": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "005-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "005-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "005-face-480.webp"
+    }
+   ],
+   "color": "#b9bbbc",
+   "source": "38c96842-06f1-4b4a-83f9-b0e836019ebd 拷贝.jpg"
+  },
+  "wall": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 1992,
+     "file": "005-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 1195,
+     "file": "005-wall-900.webp"
+    }
+   ],
+   "color": "#616b6b",
+   "source": "IMG_20261120_131719.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "005-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "005-detail-800.webp"
+    }
+   ],
+   "color": "#767370",
+   "source": "IMG_20261120_131735.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "005-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "005-back-600.webp"
+    }
+   ],
+   "color": "#979697",
+   "source": "IMG_20261204_152208.jpg"
+  }
+ },
+ "006": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "006-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "006-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "006-face-480.webp"
+    }
+   ],
+   "color": "#c3bcbb",
+   "source": "d4723eb1-5950-4b8d-a629-ffca3e9c4a4c 拷贝.jpg"
+  },
+  "wall": {
+   "width": 4080,
+   "height": 3072,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 1129,
+     "file": "006-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 678,
+     "file": "006-wall-900.webp"
+    }
+   ],
+   "color": "#7f716d",
+   "source": "IMG_20261120_131528.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "006-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "006-detail-800.webp"
+    }
+   ],
+   "color": "#8d7479",
+   "source": "IMG_20261120_131600.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "006-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "006-back-600.webp"
+    }
+   ],
+   "color": "#8e8d8d",
+   "source": "IMG_20261204_151915.jpg"
+  }
+ },
+ "007": {
+  "face": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1600,
+     "h": 2133,
+     "file": "007-face-1600.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "007-face-900.webp"
+    },
+    {
+     "w": 480,
+     "h": 640,
+     "file": "007-face-480.webp"
+    }
+   ],
+   "color": "#aaafbf",
+   "source": "d0b2a07e-5a8b-4ae0-9a65-e3a040240f0f 拷贝.jpg"
+  },
+  "wall": {
+   "width": 3000,
+   "height": 4000,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 2000,
+     "file": "007-wall-1500.webp"
+    },
+    {
+     "w": 900,
+     "h": 1200,
+     "file": "007-wall-900.webp"
+    }
+   ],
+   "color": "#b3b3b8",
+   "source": "1195c602-284c-444e-9f2b-490f63eb820e 拷贝.jpg"
+  },
+  "detail": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1300,
+     "h": 1727,
+     "file": "007-detail-1300.webp"
+    },
+    {
+     "w": 800,
+     "h": 1062,
+     "file": "007-detail-800.webp"
+    }
+   ],
+   "color": "#707b98",
+   "source": "IMG_20261129_114803.jpg"
+  },
+  "back": {
+   "width": 3072,
+   "height": 4080,
+   "variants": [
+    {
+     "w": 1000,
+     "h": 1328,
+     "file": "007-back-1000.webp"
+    },
+    {
+     "w": 600,
+     "h": 797,
+     "file": "007-back-600.webp"
+    }
+   ],
+   "color": "#8b8a89",
+   "source": "IMG_20261204_151354.jpg"
+  }
+ },
+ "studio": {
+  "portrait": {
+   "width": 4080,
+   "height": 2296,
+   "variants": [
+    {
+     "w": 1400,
+     "h": 788,
+     "file": "portrait-1400.webp"
+    },
+    {
+     "w": 700,
+     "h": 394,
+     "file": "portrait-700.webp"
+    }
+   ],
+   "color": "#3c4244",
+   "source": "IMG_20261018_120405.jpg"
+  },
+  "about-portrait": {
+   "width": 3072,
+   "height": 4096,
+   "variants": [
+    {
+     "w": 1400,
+     "h": 1867,
+     "file": "about-portrait-1400.webp"
+    },
+    {
+     "w": 700,
+     "h": 933,
+     "file": "about-portrait-700.webp"
+    }
+   ],
+   "color": "#6f8090",
+   "source": "mmexport1795836633270.jpg"
+  },
+  "studio-1": {
+   "width": 3072,
+   "height": 4096,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 2000,
+     "file": "studio-1-1500.webp"
+    },
+    {
+     "w": 800,
+     "h": 1067,
+     "file": "studio-1-800.webp"
+    }
+   ],
+   "color": "#86827e",
+   "source": "mmexport1795836650251.jpg"
+  },
+  "studio-2": {
+   "width": 3072,
+   "height": 4096,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 2000,
+     "file": "studio-2-1500.webp"
+    },
+    {
+     "w": 800,
+     "h": 1067,
+     "file": "studio-2-800.webp"
+    }
+   ],
+   "color": "#868381",
+   "source": "mmexport1795836678497.jpg"
+  },
+  "studio-3": {
+   "width": 3027,
+   "height": 4036,
+   "variants": [
+    {
+     "w": 1500,
+     "h": 2000,
+     "file": "studio-3-1500.webp"
+    },
+    {
+     "w": 800,
+     "h": 1067,
+     "file": "studio-3-800.webp"
+    }
+   ],
+   "color": "#686e71",
+   "source": "mmexport1795836758108.jpg"
+  }
+ }
+}

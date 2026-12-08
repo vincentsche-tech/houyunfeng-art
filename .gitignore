@@ -1,0 +1,8 @@
+_build/__pycache__/
+tmp_check.jpg
+tmp_crop_check.jpg
+.vercel
+.DS_Store
+tmp/
+_probe.html
+_phone*.html
