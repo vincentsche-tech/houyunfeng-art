@@ -140,7 +140,7 @@
     btn.disabled = true;
     say("Sending…");
 
-    fetch("/api/inquire", {
+    fetch("/api/inquire/", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data)
