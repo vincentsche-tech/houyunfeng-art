@@ -51,8 +51,8 @@ def bbox_of_canvas(path):
     return [round(v) for v in box], (round(bw), round(bh))
 
 
-def hero_crop(wid, fname, widths=(1400, 900), ratio=0.64, zoom=2.45):
-    """Frame the painting inside its room: keep 3x its height of wall around it."""
+def hero_crop(wid, fname, widths=(1400, 900), ratio=0.74, zoom=1.62):
+    """Frame the painting inside its room: enough wall to read the scale, not enough to drown it."""
     path = os.path.join(SRC, wid, fname)
     res = bbox_of_canvas(path)
     if not res:

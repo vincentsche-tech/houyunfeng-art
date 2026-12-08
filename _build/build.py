@@ -296,7 +296,7 @@ def build_home():
          srcset="/assets/img/works/001-hero-900.webp 900w, /assets/img/works/001-hero-1400.webp 1400w"
          sizes="(max-width:860px) 100vw, 55vw"
          alt="{esc(hero_work['en'])} hanging on a white wall in daylight"
-         width="900" height="1400" fetchpriority="high">
+         width="900" height="1216" fetchpriority="high">
     <div class="hero__caption">{esc(hero_work['en'])} · {hero_work['w']} × {hero_work['h']} cm · {hero_work['year']}</div>
   </div>
 </section>
