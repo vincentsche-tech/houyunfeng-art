@@ -407,6 +407,10 @@ section { position: relative; }
 
 .split--portrait { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr); }
 
+/* Lineage block: the photograph carries the information, so it takes the
+   wider column and the text runs narrower beside it. */
+.split--lineage { grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); }
+
 .split img { width: 100%; }
 
 /* ---------- studio strip -------------------------------------------------- */
@@ -795,7 +799,8 @@ body.is-locked { overflow: hidden; }
   .work-info { position: static; }
 
   .split,
-  .split--portrait { grid-template-columns: 1fr; }
+  .split--portrait,
+  .split--lineage { grid-template-columns: 1fr; }
 
   .steps { grid-template-columns: 1fr; }
 

@@ -555,7 +555,8 @@ def build_about():
 "image":"{SITE['url']}/assets/img/studio/portrait-1400.webp",
 "description":"Chinese painter working with an airbrush on canvas; his subject is the shadow that leaves cast on a lit surface.",
 "address":{{"@type":"PostalAddress","addressLocality":"Chengdu","addressCountry":"CN"}},
-"knowsAbout":["acrylic painting","airbrush","biophilic art","light and shadow"]}}
+"alumniOf":{{"@type":"CollegeOrUniversity","name":"Yunnan University"}},
+"knowsAbout":["acrylic painting","airbrush","biophilic art","light and shadow","’85 New Wave","Yunnan contemporary art"]}}
 </script>"""
 
     body = f"""<main>
@@ -580,7 +581,7 @@ def build_about():
         the light that reaches a wall after passing through a tree.</p>
 
         <p>Hou Yunfeng was born in Sichuan in 1988 and studied painting at Yunnan University,
-        where he worked under Mao Xuhui, a central figure of the ’85 New Wave. For ten years
+        where he studied under Mao Xuhui. For ten years
         before this series he showed in museum and gallery exhibitions across China, painting
         in a register far louder than the work you see here.</p>
 
@@ -596,6 +597,48 @@ def build_about():
 
         <p>The canvases are stretched by hand on 3–4 cm frames with the sides painted, so they can
         be hung without a frame — the way he intends them to be seen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tight">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">Lineage</p>
+        <h2 class="h2">Taught to look outdoors</h2>
+      </div>
+    </div>
+    <div class="split split--lineage" style="align-items:start">
+      <figure class="reveal" style="margin:0">
+        <img src="/assets/img/studio/maoxuhui-1440.webp"
+             srcset="/assets/img/studio/maoxuhui-720.webp 720w, /assets/img/studio/maoxuhui-1440.webp 1440w"
+             sizes="(max-width: 760px) 92vw, 620px"
+             alt="Mao Xuhui seated in his Kunming studio, writing in a monograph held open on his knee, while Hou Yunfeng watches"
+             loading="lazy" decoding="async" width="1440" height="1800">
+        <figcaption class="small" style="margin-top:10px">Mao Xuhui inscribing a monograph for
+        the artist. Kunming, December 2026.</figcaption>
+      </figure>
+      <div>
+        <p>Mao Xuhui led the Southwest Art Group and its New Figurative exhibitions from 1985 to
+        1989 — the movement that became known as the ’85 New Wave — and taught at Yunnan
+        University from 2001 to 2016, which is where Hou Yunfeng studied with him.</p>
+
+        <p>What carried over was less a style than a habit. From 2006 Mao Xuhui took students to
+        paint outdoors in the Guishan hills outside Kunming, working from the landscape in front
+        of them rather than from a photograph. Looking at light as it actually falls, and not as
+        it is remembered, is a discipline of the same kind — and it is what the leaf shadows in
+        this series ask for.</p>
+
+        <p>His own painting turned ordinary objects — parents, chairs, scissors — into a language
+        for authority and inheritance, and is held in the collections of the Long Museum, the
+        Yuz Museum and the Ullens Foundation. What passed to a student was less dramatic: the
+        habit of working from what is actually in front of you, for as long as it takes.</p>
+
+        <p>He is written into the standard accounts of the period — Lü Peng’s history of Chinese
+        modern art, Gao Minglu’s survey of the ’85 movement. The lineage matters here for the
+        habits it carried, not for the name.</p>
       </div>
     </div>
   </div>
