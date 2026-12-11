@@ -21,11 +21,11 @@ def font(size):
     return ImageFont.load_default()
 
 
-def cover(im, w, h):
+def cover(im, w, h, p=0.42):
     s = max(w / im.width, h / im.height)
     im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
     left = (im.width - w) // 2
-    top = int((im.height - h) * 0.42)
+    top = int((im.height - h) * p)
     return im.crop((left, top, left + w, top + h))
 
 
@@ -36,8 +36,8 @@ def tracked(draw, xy, text, f, fill, tracking=0):
         x += draw.textlength(ch, font=f) + tracking
 
 
-def card(img_path, out_path, label=""):
-    base = cover(Image.open(img_path).convert("RGB"), W, H)
+def card(img_path, out_path, label="", p=0.42):
+    base = cover(Image.open(img_path).convert("RGB"), W, H, p)
 
     # soft darkening at the bottom so the wordmark reads on any image
     grad = Image.new("L", (1, 200), 0)
@@ -65,6 +65,7 @@ def main():
     card(f"{src}/works/001-wall-1500.webp", f"{out}/home.jpg", "Whispers of Light")
     card(f"{src}/works/006-crop-1600.webp", f"{out}/works.jpg", "The 2026 series")
     card(f"{src}/studio/portrait-1400.webp", f"{out}/about.jpg", "Hou Yunfeng")
+    card(f"{src}/studio/maoxuhui-hou-1440.webp", f"{out}/lineage.jpg", "Lineage", 0.08)
     card(f"{src}/works/004-wall-1500.webp", f"{out}/commissions.jpg", "Commissions")
     card(f"{src}/works/003-crop-1600.webp", f"{out}/contact.jpg", "Inquire")
 

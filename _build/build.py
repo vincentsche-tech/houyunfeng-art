@@ -814,16 +814,16 @@ def build_lineage():
   </div>
 </section>
 
-<section class="sec" style="padding-top:0">
+<section class="sec" style="padding-top:clamp(26px,4vw,46px)">
   <div class="wrap wrap--narrow">
     <figure class="reveal" style="margin:0;max-width:620px">
-      <img src="/assets/img/studio/maoxuhui-1440.webp"
-           srcset="/assets/img/studio/maoxuhui-720.webp 720w, /assets/img/studio/maoxuhui-1440.webp 1440w"
+      <img src="/assets/img/studio/maoxuhui-hou-1440.webp"
+           srcset="/assets/img/studio/maoxuhui-hou-720.webp 720w, /assets/img/studio/maoxuhui-hou-1440.webp 1440w"
            sizes="(max-width: 760px) 92vw, 620px"
-           alt="Mao Xuhui seated in his Kunming studio, writing in a monograph held open on his knee, while Hou Yunfeng watches"
+           alt="Mao Xuhui in a flat cap and plaid jacket and Hou Yunfeng in a tan work jacket, standing side by side in a studio, in front of a large painting of a figure working at an easel outdoors"
            loading="lazy" decoding="async" width="1440" height="1800">
-      <figcaption class="small" style="margin-top:10px">Mao Xuhui inscribing a monograph for
-      the artist. Kunming, December 2026.</figcaption>
+      <figcaption class="small" style="margin-top:10px">Mao Xuhui and Hou Yunfeng.
+      Kunming, December 2026.</figcaption>
     </figure>
   </div>
 </section>
@@ -859,7 +859,7 @@ def build_lineage():
          "Hou Yunfeng studied at Yunnan University's Second Oil Painting Studio under Mao Xuhui, "
          "graduating in 2012. The Guishan teaching line, from the 1979 stone village to the 2020 "
          "Tang exhibition, and the artist's exhibition record.",
-         body, "/lineage/", "/assets/img/og/about.jpg", jsonld)
+         body, "/lineage/", "/assets/img/og/lineage.jpg", jsonld)
 
 
 def build_commissions():
