@@ -98,6 +98,39 @@ WORKS = [
     },
 ]
 
+# Education and exhibition record exactly as supplied by the artist, December 2026.
+# Venue names are the artists' own transcriptions; confirm the English forms with him
+# before treating any of them as an official title.
+EDUCATION = {
+    "school": "Yunnan University",
+    "school_zh": "云南大学",
+    "faculty": "School of Art and Design",
+    "studio": "the Second Oil Painting Studio",
+    "degree_year": 2012,
+    "born": 1988,
+    "born_place": "Sichuan",
+    "mentor": "Mao Xuhui",
+}
+
+EXHIBITIONS = [
+    {"year": 2023, "title": "After Landscape", "zh": "风景后",
+     "venue": "Kunming Contemporary Art Museum", "city": "Kunming", "kind": "group"},
+    {"year": 2022, "title": "The Shock of the Image", "zh": "图像的震撼",
+     "venue": "Chengdu Art Museum", "city": "Chengdu", "kind": "group"},
+    {"year": 2019, "title": "Gathering and Encounter", "zh": "相聚相遇艺术家作品展",
+     "venue": "Shixi Art Space", "city": "Chengdu", "kind": "group"},
+    {"year": 2017, "title": "The 8th New Talents and New Works Exhibition", "zh": "第八届新人新作美术作品展",
+     "venue": "Sichuan Art Museum", "city": "Chengdu", "kind": "group"},
+    {"year": 2014, "title": "Sichuan Young Oil Painters Exhibition", "zh": "四川青年油画展",
+     "venue": "Sichuan Art Museum", "city": "Chengdu", "kind": "group"},
+    {"year": 2013, "title": "You and I in the Landscape", "zh": "风景中的我和你",
+     "venue": "Yuanshengfang Gallery", "city": "Kunming", "kind": "group"},
+    {"year": 2012, "title": "Ark 2012: Contemporary University Students Nomination Exhibition", "zh": "2012 之舟当代大学生提名展",
+     "venue": "Beijing Modern Art Museum", "city": "Beijing", "kind": "group"},
+    {"year": 2012, "title": "Hasty Passages", "zh": "匆匆行色",
+     "venue": "Yunnan University Art Museum", "city": "Kunming", "kind": "solo"},
+]
+
 ROLE_CAPTIONS = {
     "face": "Full view",
     "wall": "In situ",
@@ -153,6 +186,7 @@ def meta_block(title, desc, path, og_image, kind="website", extra=""):
 NAV_ITEMS = [
     ("/works/", "Works"),
     ("/about/", "About"),
+    ("/lineage/", "Lineage"),
     ("/commissions/", "Commissions"),
     ("/contact/", "Inquire"),
 ]
@@ -186,6 +220,7 @@ def footer():
         <ul>
           <li><a href="/works/">Works</a></li>
           <li><a href="/about/">About the artist</a></li>
+          <li><a href="/lineage/">Lineage &amp; record</a></li>
           <li><a href="/commissions/">Commissions</a></li>
           <li><a href="/contact/">Inquire</a></li>
         </ul>
@@ -555,7 +590,8 @@ def build_about():
 "image":"{SITE['url']}/assets/img/studio/portrait-1400.webp",
 "description":"Chinese painter working with an airbrush on canvas; his subject is the shadow that leaves cast on a lit surface.",
 "address":{{"@type":"PostalAddress","addressLocality":"Chengdu","addressCountry":"CN"}},
-"alumniOf":{{"@type":"CollegeOrUniversity","name":"Yunnan University"}},
+"alumniOf":{{"@type":"CollegeOrUniversity","name":"Yunnan University",
+"department":{{"@type":"Organization","name":"School of Art and Design, Second Oil Painting Studio"}}}},
 "knowsAbout":["acrylic painting","airbrush","biophilic art","light and shadow","’85 New Wave","Yunnan contemporary art"]}}
 </script>"""
 
@@ -580,10 +616,10 @@ def build_about():
         <p class="lede" style="max-width:38ch;margin-bottom:26px">One subject, held for a decade:
         the light that reaches a wall after passing through a tree.</p>
 
-        <p>Hou Yunfeng was born in Sichuan in 1988 and studied painting at Yunnan University,
-        where he studied under Mao Xuhui. For ten years
-        before this series he showed in museum and gallery exhibitions across China, painting
-        in a register far louder than the work you see here.</p>
+        <p>Hou Yunfeng was born in Sichuan in 1988 and studied painting at Yunnan University’s
+        Second Oil Painting Studio, where his tutor was Mao Xuhui; he graduated in 2012. For the
+        decade that followed he showed in museums and galleries across China — Kunming, Chengdu,
+        Beijing — painting in a register far louder than the work you see here.</p>
 
         <p>The paintings on this site began as a private exercise in 2026 — an attempt to paint
         something he had only ever noticed in passing: the few minutes in the late afternoon when
@@ -610,7 +646,7 @@ def build_about():
         <h2 class="h2">Taught to look outdoors</h2>
       </div>
     </div>
-    <div class="split split--lineage" style="align-items:start">
+    <div class="split split--lineage">
       <figure class="reveal" style="margin:0">
         <img src="/assets/img/studio/maoxuhui-1440.webp"
              srcset="/assets/img/studio/maoxuhui-720.webp 720w, /assets/img/studio/maoxuhui-1440.webp 1440w"
@@ -622,23 +658,16 @@ def build_about():
       </figure>
       <div>
         <p>Mao Xuhui led the Southwest Art Group and its New Figurative exhibitions from 1985 to
-        1989 — the movement that became known as the ’85 New Wave — and taught at Yunnan
-        University from 2001 to 2016, which is where Hou Yunfeng studied with him.</p>
+        1989 — the current that became known as the ’85 New Wave — and taught at Yunnan
+        University from 2001 to 2016, which is where Hou Yunfeng studied with him, graduating
+        from the Second Oil Painting Studio in 2012.</p>
 
-        <p>What carried over was less a style than a habit. From 2006 Mao Xuhui took students to
-        paint outdoors in the Guishan hills outside Kunming, working from the landscape in front
-        of them rather than from a photograph. Looking at light as it actually falls, and not as
-        it is remembered, is a discipline of the same kind — and it is what the leaf shadows in
-        this series ask for.</p>
+        <p>What passed to a student was less a style than a habit: working from what is actually
+        in front of you, for as long as it takes. The leaf shadows in this series are that habit
+        pointed at one problem for a decade.</p>
 
-        <p>His own painting turned ordinary objects — parents, chairs, scissors — into a language
-        for authority and inheritance, and is held in the collections of the Long Museum, the
-        Yuz Museum and the Ullens Foundation. What passed to a student was less dramatic: the
-        habit of working from what is actually in front of you, for as long as it takes.</p>
-
-        <p>He is written into the standard accounts of the period — Lü Peng’s history of Chinese
-        modern art, Gao Minglu’s survey of the ’85 movement. The lineage matters here for the
-        habits it carried, not for the name.</p>
+        <p style="margin-top:26px"><a class="link-arrow" href="/lineage/">The Guishan line,
+        and the full exhibition record <span>→</span></a></p>
       </div>
     </div>
   </div>
@@ -685,8 +714,152 @@ def build_about():
 
     page("/about/", "About Hou Yunfeng — Painter of Leaf-Shadow Light",
          "Hou Yunfeng (b. 1988, Sichuan) paints the shadow that leaves cast on a lit surface, "
-         "using an airbrush and acrylic on canvas. Studied at Yunnan University under Mao Xuhui.",
+         "using an airbrush and acrylic on canvas. Graduated from Yunnan University's Second Oil "
+         "Painting Studio in 2012, under Mao Xuhui.",
          body, "/about/", "/assets/img/og/about.jpg", jsonld)
+
+
+def build_lineage():
+    jsonld = f"""
+<script type="application/ld+json">
+{{"@context":"https://schema.org","@type":"Person","name":"Hou Yunfeng",
+"alternateName":"侯云峰","jobTitle":"Painter","url":"{SITE['url']}/lineage/",
+"image":"{SITE['url']}/assets/img/studio/portrait-1400.webp",
+"birthDate":"1988","birthPlace":{{"@type":"Place","name":"Sichuan, China"}},
+"alumniOf":{{"@type":"CollegeOrUniversity","name":"Yunnan University",
+"department":{{"@type":"Organization","name":"School of Art and Design, Second Oil Painting Studio"}}}},
+"knowsAbout":["airbrush painting","Guishan","Yunnan contemporary art","’85 New Wave","Southwest Art Group"],
+"subjectOf":{{"@type":"WebPage","name":"The Guishan Lineage","url":"{SITE['url']}/lineage/"}}}}
+</script>"""
+
+    rows = "\n".join(
+        f"""      <li class="cv__row">
+        <span class="cv__year">{e['year']}</span>
+        <span class="cv__body">
+          <span class="cv__title">{esc(e['title'])}{' — solo' if e['kind'] == 'solo' else ''}</span>
+          <span class="cv__zh">{esc(e['zh'])}</span>
+          <span class="cv__venue">{esc(e['venue'])}, {esc(e['city'])}</span>
+        </span>
+      </li>"""
+        for e in EXHIBITIONS
+    )
+
+    body = f"""<main>
+<section class="sec sec--tight" style="padding-top:clamp(44px,6vw,84px);padding-bottom:0">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">Lineage</p>
+    <h1 class="display" style="margin:16px 0 20px;max-width:26ch">The Guishan Lineage</h1>
+    <p class="lede" style="max-width:52ch">Hou Yunfeng graduated from the Second Oil Painting
+    Studio at Yunnan University in 2012, under Mao Xuhui. That studio is part of a teaching line
+    with a fixed address in the countryside: a stone village in the Guishan hills south of
+    Kunming.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding:clamp(26px,3.4vw,44px) 0 0">
+  <div class="wrap wrap--narrow prose">
+    <h2 class="h3" style="margin:0 0 14px">A line that begins in a stone village</h2>
+    <p>In 1979 Mao Xuhui went looking for a village in the Guishan hills with Zhang Xiaogang and
+    Ye Yongqing. They found Nuohei — a Yi settlement where the houses, the lanes and the walls are
+    all built from stone, and even the roof tiles are cut slate. What struck them was not the
+    scenery but its hardness: an old, poor, mineral place that none of the painting language they
+    had been taught could describe.</p>
+
+    <p>The first body of work to come out of it was <em>Guishan Series</em>, painted in 1982, the
+    year Mao Xuhui left art school. Guishan stayed in his work from then on, returning whenever
+    the urban subjects of his other series had run their course.</p>
+
+    <h2 class="h3" style="margin:clamp(34px,5vw,52px) 0 14px">Teaching made into a habit</h2>
+    <p>Mao Xuhui taught at Yunnan University's School of Art and Design from 2001 to 2016. The
+    school set up a painting programme in 2004, and he took on its first intake. In September 2006
+    he went back to Guishan with a group of students; the trip was repeated every year after that
+    and became his standing teaching practice. He came to call those students <em>Yunnan Seeds</em>
+    — painters who had grown up closer to the land than his own generation had, and whose work he
+    wanted to bring into a contemporary conversation without sanding that origin off.</p>
+
+    <p>The method was never about landscape as a subject. It was about the discipline of working
+    from what is actually in front of you: how light lands on a specific wall at a specific hour,
+    changing faster than you can remember it. That is the same demand the leaf shadows in Hou
+    Yunfeng's own paintings make.</p>
+
+    <h2 class="h3" style="margin:clamp(34px,5vw,52px) 0 14px">Named in public, 2020</h2>
+    <p>In July 2020 Tang Contemporary Art in Bangkok mounted <em>Guishan — Mao Xuhui and His
+    Students</em>, the first exhibition to treat this teaching line itself as the subject. Seven
+    of his students showed: Ma Dan, Li Rui, Xun Guipin, Wang Rui, Su Bin, Liu Renxian and Liu
+    Chunliu. It is the clearest public record of who came through the studio in those years.</p>
+
+    <h2 class="h3" style="margin:clamp(34px,5vw,52px) 0 14px">Where Hou Yunfeng sits in it</h2>
+    <p>Hou Yunfeng was born in Sichuan in 1988 and entered the same school, in the Second Oil
+    Painting Studio — the studio Su Bin had left in 2009 — and graduated in 2012 with Mao Xuhui as
+    his tutor. His graduation solo, <em>Hasty Passages</em>, opened at the Yunnan University Art
+    Museum that same year.</p>
+
+    <p>What followed was a decade of group exhibitions in Kunming, Chengdu and Beijing, including
+    the Kunming Contemporary Art Museum, the Chengdu Art Museum and the Sichuan Art Museum. The
+    paintings on this site are the first series he has made since, and the first he has shown on
+    their own.</p>
+
+    <p>None of that is what a student inherits. What carries across a studio is smaller and more
+    durable: the willingness to sit in front of one thing until it gives up its actual appearance,
+    rather than the appearance you already know how to paint.</p>
+
+    <div class="facts">
+      <div><dt>Born</dt><dd>1988, Sichuan</dd></div>
+      <div><dt>Education</dt><dd>Yunnan University, School of Art and Design —
+      Second Oil Painting Studio, 2012</dd></div>
+      <div><dt>Tutor</dt><dd>Mao Xuhui</dd></div>
+      <div><dt>First solo</dt><dd><em>Hasty Passages</em>, Yunnan University Art Museum, 2012</dd></div>
+      <div><dt>Most recent</dt><dd><em>After Landscape</em>, Kunming Contemporary Art Museum, 2023</dd></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap wrap--narrow">
+    <figure class="reveal" style="margin:0;max-width:620px">
+      <img src="/assets/img/studio/maoxuhui-1440.webp"
+           srcset="/assets/img/studio/maoxuhui-720.webp 720w, /assets/img/studio/maoxuhui-1440.webp 1440w"
+           sizes="(max-width: 760px) 92vw, 620px"
+           alt="Mao Xuhui seated in his Kunming studio, writing in a monograph held open on his knee, while Hou Yunfeng watches"
+           loading="lazy" decoding="async" width="1440" height="1800">
+      <figcaption class="small" style="margin-top:10px">Mao Xuhui inscribing a monograph for
+      the artist. Kunming, December 2026.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec sec--tight" style="border-top:1px solid var(--rule)">
+  <div class="wrap wrap--narrow">
+    <div class="sec__head">
+      <div>
+        <p class="eyebrow">Selected exhibitions</p>
+        <h2 class="h2">Record</h2>
+      </div>
+    </div>
+    <ol class="cv">
+{rows}
+    </ol>
+    <p class="small" style="margin-top:26px;max-width:52ch">Venue names are given in English as
+    transcribed by the studio. Earlier work can be seen on request.</p>
+  </div>
+</section>
+
+<section class="sec sec--tight" style="border-top:1px solid var(--rule)">
+  <div class="wrap wrap--narrow">
+    <p class="h3" style="margin:0 0 24px">The short version, or the work.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="/about/">About the artist <span class="btn__arrow">→</span></a>
+      <a class="btn btn--solid" href="/works/">The series <span class="btn__arrow">→</span></a>
+    </div>
+  </div>
+</section>
+</main>"""
+
+    page("/lineage/", "The Guishan Lineage — Hou Yunfeng and Mao Xuhui",
+         "Hou Yunfeng studied at Yunnan University's Second Oil Painting Studio under Mao Xuhui, "
+         "graduating in 2012. The Guishan teaching line, from the 1979 stone village to the 2020 "
+         "Tang exhibition, and the artist's exhibition record.",
+         body, "/lineage/", "/assets/img/og/about.jpg", jsonld)
 
 
 def build_commissions():
@@ -918,7 +1091,7 @@ def build_contact():
 
 
 def build_static():
-    urls = ["/", "/works/", "/about/", "/commissions/", "/contact/"]
+    urls = ["/", "/works/", "/about/", "/lineage/", "/commissions/", "/contact/"]
     urls += [f"/works/{w['slug']}/" for w in WORKS]
     body = "".join(
         f"<url><loc>{SITE['url']}{u}</loc><changefreq>{'weekly' if u in ('/', '/works/') else 'monthly'}</changefreq>"
@@ -957,6 +1130,7 @@ def main():
     for i, w in enumerate(WORKS):
         build_work(w, i)
     build_about()
+    build_lineage()
     build_commissions()
     build_contact()
     build_static()
